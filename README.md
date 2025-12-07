@@ -1,3 +1,4 @@
+
 # Worker Management System
 
 A full-stack worker attendance, salary, and payment management application built with **React**, **Node.js**, **Express**, and **MySQL**.
@@ -26,3 +27,6 @@ A full-stack worker attendance, salary, and payment management application built
 ## 📦 Installation
 
 ### Backend
+# worker-management-system
+
+c7769760278be49d2781427bfdbcdb764d15dff5
